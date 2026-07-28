@@ -43,28 +43,69 @@ obtained from this page.
 
 ## What it does
 
-- **Finds every session, across every profile.** Merges all your Claude config
-  roots (`.claude`, `.claude-work`, `CLAUDE_CONFIG_DIR`, and any you add) into
-  one list, instead of only the current folder.
-- **Search across everything** - title, first and last message, project, git
-  branch, model, and session id.
-- **Resume in place.** Opens a real terminal inside the app running
-  `claude --resume` in that session's original directory. Several at once, as
-  tabs.
-- **Read full transcripts,** with roles, models, timestamps, and tool calls.
-- **Browse project files** with syntax highlighting for SQL, YAML, Python,
-  TypeScript, Rust, Go, and more, plus inline PDF, image, and Markdown preview.
-- **See your usage** - session, message, and token totals, an activity chart,
-  tokens by model, and top projects.
-- **Star and rename** the sessions that matter. Stored locally; your original
+### Find any conversation
+
+- **Every session, every profile in one list.** Merges all your Claude config
+  roots (`.claude`, `.claude-work`, `CLAUDE_CONFIG_DIR`, and any you add)
+  instead of showing only the folder you happen to be in. Grouped by project,
+  with counts and last-activity times.
+- **Search across everything at once:** title, first and last message, project
+  name and path, git branch, model, and session id. Live match count, one-click
+  clear, Escape to reset.
+- **Readable titles.** Raw first messages are often tool output or a wall of
+  markdown; titles are condensed to the first meaningful sentence.
+- **Star your favorites** so the conversations that matter are one click away,
+  instead of scrolling a hundred rows to find the good one.
+- **Rename any session** to something you will recognise later. Your original
   transcripts are never modified.
-- **Terminal that behaves like Windows.** Ctrl+V pastes, Ctrl+A selects,
-  Ctrl+C copies a selection. Drop a file on it and the full path is typed for
-  you, so you can hand Claude Code an exact file.
-- **Start a new session** in any folder, under whichever profile you pick.
-- **Library** of the skills, agents, and MCP servers found across your
-  profiles, so you can see what you configured and where.
-- **Light, dark, and system themes,** and a layout that remembers itself.
+
+### Read it properly
+
+- Full transcript with colour-coded roles, per-message model and timestamp, and
+  tool calls dimmed so they do not drown out the conversation
+- Header showing project path, git branch, message count, token usage, profile,
+  and session id
+
+### Get back to work
+
+- **Resume in place.** Opens a real terminal inside the app running
+  `claude --resume` in that session's own directory. No copying ids.
+- **Start a new session** in the selected project, or any folder you pick, under
+  whichever profile you choose.
+- **Several terminals at once,** as tabs. They keep running while you browse
+  elsewhere.
+- **Dock it where you want:** right-hand side or along the bottom, drag to
+  resize, collapse to a rail when you need the space.
+- **Windows keyboard behaviour:** Ctrl+V pastes, Ctrl+A selects, Ctrl+C copies a
+  selection. **Drop a file on the terminal** and its full path is typed for you,
+  so you can hand Claude Code an exact file.
+
+### Browse the files
+
+- **Syntax highlighting** for SQL, YAML, Python, TypeScript, JavaScript, Rust,
+  Go, Java, C, C++, C#, Ruby, shell, PowerShell, JSON, TOML, XML, HTML, CSS,
+  Dockerfile, and Markdown, following your theme
+- **Rendered previews** for Markdown, PDF, HTML, and images, with a full-screen
+  view
+- Reachable from any session in one click, or on its own from the top bar
+
+### See what you have configured
+
+- **Library** of every skill, agent, and MCP server across your profiles and
+  projects, gathered from `skills/`, `agents/`, and `.mcp.json`
+- Filter by type, search names and descriptions, and reveal any of them on disk
+
+### Understand your usage
+
+- Sessions, messages, total tokens with an input and output split, cache tokens
+- 21-day activity chart, tokens by model, and your busiest projects
+
+### Living with it
+
+- Light, dark, and system themes, syntax colours included
+- Layout remembered between runs: pane widths, dock size, and dock position
+- Automatic signed updates, offered in a banner rather than installed behind
+  your back
 
 ## Privacy
 
