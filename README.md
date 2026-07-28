@@ -4,8 +4,8 @@ Download page for **Claude Session Deck**, a Windows desktop app that lets you
 browse, search, and resume every local Claude Code session across all your
 projects, from one place.
 
-Built by [Dakota Analytics](https://dakotaanalytics.com). This repository hosts
-installers only. The source code is not published here.
+Built by Dakota Analytics. This repository hosts installers only; the source
+lives in a separate internal repository. Free to use, for anyone.
 
 > **Not an Anthropic product.** Claude Session Deck is an independent tool made
 > by Dakota Analytics. It is not affiliated with, endorsed by, or sponsored by
@@ -70,16 +70,20 @@ The app runs entirely on your machine.
 Treat it as equivalent to filesystem access: anyone who can use your unlocked
 machine can read your Claude Code history through it.
 
-## Support
+## Problems and suggestions
 
-Report a problem through your usual Dakota Analytics channel, or email
-support@dakotaanalytics.com. Please do not include transcript contents or
-client names.
+Open an [issue](../../issues). Bug reports, feature ideas, and rough edges are
+all welcome.
+
+Please redact before posting: no transcript contents, API keys, or client
+names in issues or screenshots.
+
+Dakota Analytics staff can also use the internal repository and the usual
+team channels.
 
 ## Licence
 
-Free to use under the terms in [LICENSE](LICENSE). Binaries only; no source
-code rights are granted.
+Free to use. See [LICENSE](LICENSE).
 
 Open-source components included in the binary are listed in
 [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
