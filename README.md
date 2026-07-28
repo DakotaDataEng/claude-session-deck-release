@@ -16,9 +16,11 @@ lives in a separate internal repository. Free to use, for anyone.
 
 Get the latest build from the [**Releases**](../../releases/latest) page.
 
+Full feature list: [what it does](#what-it-does).
+
 | File | Use it when |
 |---|---|
-| `Claude.Session.Deck_x.y.z_x64-setup.exe` | **Start here.** Normal install, per-user, no admin rights. About 1.8 MB. |
+| `Claude.Session.Deck_x.y.z_x64-setup.exe` | **Start here.** Normal install, per-user, no admin rights. About 2.6 MB. |
 | `Claude.Session.Deck_x.y.z_x64_en-US.msi` | Managed deployment through Intune or Group Policy. |
 | `claude-session-deck-portable.exe` | No install at all. Run it from anywhere, including a USB stick. |
 
@@ -56,7 +58,13 @@ obtained from this page.
   tokens by model, and top projects.
 - **Star and rename** the sessions that matter. Stored locally; your original
   transcripts are never modified.
-- **Light, dark, and system themes.**
+- **Terminal that behaves like Windows.** Ctrl+V pastes, Ctrl+A selects,
+  Ctrl+C copies a selection. Drop a file on it and the full path is typed for
+  you, so you can hand Claude Code an exact file.
+- **Start a new session** in any folder, under whichever profile you pick.
+- **Library** of the skills, agents, and MCP servers found across your
+  profiles, so you can see what you configured and where.
+- **Light, dark, and system themes,** and a layout that remembers itself.
 
 ## Privacy
 
