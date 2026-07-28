@@ -63,12 +63,28 @@ obtained from this page.
 The app runs entirely on your machine.
 
 - It reads only your own `~/.claude*` folders and files you open yourself.
-- It makes **no network calls**. Nothing is uploaded, there is no telemetry,
-  and there is no update check.
+- Nothing is uploaded and there is **no telemetry**.
+- Its only outbound request is the update check described below.
 - It has no account and no sign-in of its own.
 
 Treat it as equivalent to filesystem access: anyone who can use your unlocked
 machine can read your Claude Code history through it.
+
+## Updates
+
+Install once and the app keeps itself current. A few seconds after launch it
+checks this page for a newer version and, if there is one, offers it in a
+banner at the top of the window.
+
+- Nothing downloads until you click **Install**.
+- Every update is signed. The app verifies the signature against a key built
+  into it and refuses anything that does not match, so a tampered download
+  cannot be installed.
+- To turn it off, block the app's access to github.com. The check fails
+  quietly and the app carries on.
+
+You only need to download an installer by hand for your first install, or if
+you skipped a long way behind.
 
 ## Problems and suggestions
 
