@@ -1,0 +1,64 @@
+Claude Session Deck
+End User Licence Agreement
+
+Copyright (c) 2026 Dakota Analytics. All rights reserved.
+
+This repository distributes compiled binaries only. No source code is licensed
+or provided here.
+
+1. GRANT
+
+   Dakota Analytics grants you a non-exclusive, royalty-free, revocable licence
+   to download, install, and use the compiled application for personal or
+   internal business purposes, at no charge.
+
+2. RESTRICTIONS
+
+   You may not:
+
+   a. reverse engineer, decompile, or disassemble the application, except to
+      the extent that applicable law expressly permits despite this limitation;
+   b. redistribute, sell, rent, lease, or sublicense the application, or make
+      it available as part of a commercial offering, without prior written
+      permission from Dakota Analytics;
+   c. remove or alter any copyright, trademark, or attribution notice;
+   d. represent the application as your own work, or as a product of any party
+      other than Dakota Analytics.
+
+3. NO WARRANTY
+
+   THE APPLICATION IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+   OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT.
+
+4. LIMITATION OF LIABILITY
+
+   IN NO EVENT SHALL DAKOTA ANALYTICS BE LIABLE FOR ANY CLAIM, DAMAGES, OR
+   OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT, OR OTHERWISE,
+   ARISING FROM, OUT OF, OR IN CONNECTION WITH THE APPLICATION OR ITS USE.
+
+   The application reads local files, including your Claude Code conversation
+   history. You are responsible for how you use it and for the data it can
+   reach on your machine.
+
+5. THIRD-PARTY COMPONENTS
+
+   The application includes open-source components licensed by their
+   respective authors. Those components are governed by their own licences,
+   which take precedence over this agreement for those components. See
+   THIRD-PARTY-NOTICES.md.
+
+6. TRADEMARKS
+
+   "Claude" and "Anthropic" are trademarks of Anthropic PBC. Dakota Analytics
+   is not affiliated with, endorsed by, or sponsored by Anthropic. The name is
+   used solely to describe what this application does, namely browse
+   conversation history created by Claude Code. All other trademarks are the
+   property of their respective owners.
+
+7. TERMINATION
+
+   This licence terminates automatically if you breach any of its terms. On
+   termination you must stop using the application and delete all copies.
+
+Questions: legal@dakotaanalytics.com

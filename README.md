@@ -1,0 +1,85 @@
+# Claude Session Deck - Releases
+
+Download page for **Claude Session Deck**, a Windows desktop app that lets you
+browse, search, and resume every local Claude Code session across all your
+projects, from one place.
+
+Built by [Dakota Analytics](https://dakotaanalytics.com). This repository hosts
+installers only. The source code is not published here.
+
+> **Not an Anthropic product.** Claude Session Deck is an independent tool made
+> by Dakota Analytics. It is not affiliated with, endorsed by, or sponsored by
+> Anthropic. "Claude" is a trademark of Anthropic PBC. See
+> [LICENSE](LICENSE).
+
+## Download
+
+Get the latest build from the [**Releases**](../../releases/latest) page.
+
+| File | Use it when |
+|---|---|
+| `Claude.Session.Deck_x.y.z_x64-setup.exe` | **Start here.** Normal install, per-user, no admin rights. About 1.8 MB. |
+| `Claude.Session.Deck_x.y.z_x64_en-US.msi` | Managed deployment through Intune or Group Policy. |
+| `claude-session-deck-portable.exe` | No install at all. Run it from anywhere, including a USB stick. |
+
+### First run
+
+Windows SmartScreen will warn you, because the build is not code-signed yet.
+Choose **More info**, then **Run anyway**. Only do this for installers you
+obtained from this page.
+
+### Requirements
+
+- Windows 10 or 11, 64-bit
+- [WebView2](https://developer.microsoft.com/microsoft-edge/webview2/), already
+  present on Windows 11 and most Windows 10 machines. The installer fetches it
+  if it is missing.
+- [Claude Code](https://claude.com/download), installed, on your `PATH`, and
+  signed in, if you want the Resume and New buttons to work. Without it you can
+  still browse, search, and read your history. Claude Code is a separate
+  product with its own account, and is not bundled here.
+
+## What it does
+
+- **Finds every session, across every profile.** Merges all your Claude config
+  roots (`.claude`, `.claude-work`, `CLAUDE_CONFIG_DIR`, and any you add) into
+  one list, instead of only the current folder.
+- **Search across everything** - title, first and last message, project, git
+  branch, model, and session id.
+- **Resume in place.** Opens a real terminal inside the app running
+  `claude --resume` in that session's original directory. Several at once, as
+  tabs.
+- **Read full transcripts,** with roles, models, timestamps, and tool calls.
+- **Browse project files** with syntax highlighting for SQL, YAML, Python,
+  TypeScript, Rust, Go, and more, plus inline PDF, image, and Markdown preview.
+- **See your usage** - session, message, and token totals, an activity chart,
+  tokens by model, and top projects.
+- **Star and rename** the sessions that matter. Stored locally; your original
+  transcripts are never modified.
+- **Light, dark, and system themes.**
+
+## Privacy
+
+The app runs entirely on your machine.
+
+- It reads only your own `~/.claude*` folders and files you open yourself.
+- It makes **no network calls**. Nothing is uploaded, there is no telemetry,
+  and there is no update check.
+- It has no account and no sign-in of its own.
+
+Treat it as equivalent to filesystem access: anyone who can use your unlocked
+machine can read your Claude Code history through it.
+
+## Support
+
+Report a problem through your usual Dakota Analytics channel, or email
+support@dakotaanalytics.com. Please do not include transcript contents or
+client names.
+
+## Licence
+
+Free to use under the terms in [LICENSE](LICENSE). Binaries only; no source
+code rights are granted.
+
+Open-source components included in the binary are listed in
+[THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
