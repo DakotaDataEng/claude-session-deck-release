@@ -107,13 +107,65 @@ obtained from this page.
 - Automatic signed updates, offered in a banner rather than installed behind
   your back
 
+## New to Session Deck?
+
+The [overview PDF](../../releases/download/v0.8.1/Session-Deck-overview.pdf)
+covers every feature with screenshots, where it fits next to Claude desktop,
+common questions, and who to ask.
+
+## Questions people ask
+
+**Do I need Claude desktop, or a new account?**
+No. Session Deck uses the Claude Code and Codex already installed and signed in
+on your machine. Claude desktop can stay installed next to it.
+
+**I already use Claude desktop. Why would I want this too?**
+Claude desktop's Code tab runs several sessions in parallel, with a terminal,
+a diff view and a file editor built in. Session Deck covers the rest of the
+day: every Claude Code login and Codex in one list, search through the full
+text of everything said, conversations kept past Claude Code's 30-day cleanup,
+and a notification naming the conversation when an agent is waiting on you.
+Many people use both.
+
+**Does it cost anything?**
+Session Deck is free. Claude Code and Codex use the plans you already have.
+
+**Does it upload my conversations?**
+No. There is no telemetry and no account. It goes online for three things
+only: checking this page for updates, reading pull request checks through your
+own GitHub CLI, and sending feedback when you press **Send**.
+
+**Does it change my transcripts?**
+It reads them and keeps its own copy of Claude Code ones. It writes to a
+login's folder only when you delete a conversation, resume an archived one,
+create a login, or change how long Claude Code keeps conversations.
+
+**Will it find the conversations I already have?**
+Yes. The first time you open it, it lists every conversation in every Claude
+Code and Codex login under your home folder, plus any folder you add.
+
+**Can I use it with Codex?**
+Yes. Codex conversations sit in the same list and search, and a new task can go
+to Codex instead of Claude Code.
+
+**Why does Windows warn me when I install it?**
+The installer is not code-signed yet, so SmartScreen does not recognise it.
+Choose **More info**, then **Run anyway**, and only for an installer from this
+page.
+
+**Is it an Anthropic product?**
+No. See the note at the top of this page and [LICENSE](LICENSE).
+
 ## Privacy
 
 The app runs entirely on your machine.
 
-- It reads only your own `~/.claude*` folders and files you open yourself.
+- It reads only your own `~/.claude*` and `~/.codex*` folders, any folder you
+  add, and files you open yourself.
 - Nothing is uploaded and there is **no telemetry**.
-- Its only outbound request is the update check described below.
+- It goes online for three things only: the update check described below,
+  reading pull request checks through your own GitHub CLI, and sending
+  feedback when you press **Send**.
 - It has no account and no sign-in of its own.
 
 Treat it as equivalent to filesystem access: anyone who can use your unlocked
@@ -121,30 +173,34 @@ machine can read your Claude Code history through it.
 
 ## Updates
 
-Install once and the app keeps itself current. A few seconds after launch it
-checks this page for a newer version and, if there is one, offers it in a
-banner at the top of the window.
+Install once and the app keeps itself current. A few seconds after launch,
+and every 4 hours after that, it checks this page for a newer version.
 
-- Nothing downloads until you click **Install**.
+- By default a new version downloads in the background and installs after a
+  15 second countdown, but never while a terminal is open, so a running session
+  is not cut off. Turn off **Automatic updates** in Settings to be asked first
+  instead.
 - Every update is signed. The app verifies the signature against a key built
   into it and refuses anything that does not match, so a tampered download
   cannot be installed.
-- To turn it off, block the app's access to github.com. The check fails
-  quietly and the app carries on.
+- To stop checking altogether, block the app's access to github.com. The
+  check fails quietly and the app carries on.
 
 You only need to download an installer by hand for your first install, or if
 you skipped a long way behind.
 
 ## Problems and suggestions
 
-Open an [issue](../../issues). Bug reports, feature ideas, and rough edges are
-all welcome.
+The quickest way is from the app: on the **Help** tab, click **Feedback**,
+choose **Idea**, **Problem** or **Question**, and press **Send**. No account or
+sign-in is needed. Add your company email to get an email each time it moves
+on, and follow it under **Yours**, with any reply from us.
 
-Please redact before posting: no transcript contents, API keys, or client
-names in issues or screenshots.
+Questions, or want a quick demo? Contact Prateek Kaushik at
+prateek@dakotaanalytics.com, or send a message on Teams.
 
-Dakota Analytics staff can also use the internal repository and the usual
-team channels.
+You can also open an [issue](../../issues). Please redact before posting: no
+transcript contents, API keys, or client names in issues or screenshots.
 
 ## Licence
 
