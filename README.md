@@ -1,13 +1,14 @@
-# Claude Session Deck - Releases
+# Session Deck - Releases
 
-Download page for **Claude Session Deck**, a Windows desktop app that lets you
-browse, search, and resume every local Claude Code session across all your
-projects, from one place.
+Download page for **Session Deck**, a Windows desktop app that puts every
+Claude Code login and Codex in one window. Hand out tasks to several agents,
+see which one needs you, review what changed, and find and resume any past
+conversation across all your projects.
 
 Built by Dakota Analytics. This repository hosts installers only; the source
 lives in a separate internal repository. Free to use, for anyone.
 
-> **Not an Anthropic product.** Claude Session Deck is an independent tool made
+> **Not an Anthropic product.** Session Deck is an independent tool made
 > by Dakota Analytics. It is not affiliated with, endorsed by, or sponsored by
 > Anthropic. "Claude" is a trademark of Anthropic PBC. See
 > [LICENSE](LICENSE).
@@ -16,11 +17,12 @@ lives in a separate internal repository. Free to use, for anyone.
 
 Get the latest build from the [**Releases**](../../releases/latest) page.
 
-Full feature list: [what it does](#what-it-does).
+New here? Read the [full guide (PDF)](https://github.com/DakotaDataEng/claude-session-deck-release/releases/download/v0.10.0/Session-Deck-overview.pdf): setup, every feature with
+screenshots, and common questions. Feature list: [what it does](#what-it-does).
 
 | File | Use it when |
 |---|---|
-| `Claude.Session.Deck_x.y.z_x64-setup.exe` | **Start here.** Normal install, per-user, no admin rights. About 2.6 MB. |
+| `Claude.Session.Deck_x.y.z_x64-setup.exe` | **Start here.** Normal install, per-user, no admin rights. About 3 MB. |
 | `Claude.Session.Deck_x.y.z_x64_en-US.msi` | Managed deployment through Intune or Group Policy. |
 | `claude-session-deck-portable.exe` | No install at all. Run it from anywhere, including a USB stick. |
 
@@ -36,80 +38,95 @@ obtained from this page.
 - [WebView2](https://developer.microsoft.com/microsoft-edge/webview2/), already
   present on Windows 11 and most Windows 10 machines. The installer fetches it
   if it is missing.
-- [Claude Code](https://claude.com/download), installed, on your `PATH`, and
-  signed in, if you want the Resume and New buttons to work. Without it you can
-  still browse, search, and read your history. Claude Code is a separate
-  product with its own account, and is not bundled here.
+- [Claude Code](https://claude.com/download) or Codex, installed, on your
+  `PATH`, and signed in, if you want to start or resume conversations. Without
+  them you can still browse, search, and read your history. They are separate
+  products with their own accounts, and are not bundled here.
 
 ## What it does
 
+The [full guide](https://github.com/DakotaDataEng/claude-session-deck-release/releases/download/v0.10.0/Session-Deck-overview.pdf)
+shows every feature with screenshots. In short:
+
+### Hand out work and know who needs you
+
+- **Hand over a task** (Ctrl+Shift+T). Write what you want done and tick one or
+  more projects. Each gets its own Claude Code or Codex terminal with the task
+  typed in and sent. Start from a template, such as reviewing a pull request,
+  and save your own.
+- **Needs you and Done.** A terminal waiting for an answer is marked
+  **Needs you**, with its question on show. One that finishes while you are
+  elsewhere is marked **Done**. Ctrl+. jumps to the next one. In another app,
+  a Windows notification names the conversation, and coming back brings its
+  terminal forward.
+- **The Deck** (Ctrl+Shift+D) puts every terminal on screen in a grid, each
+  named after its conversation and marked Working, Needs you, Done or Idle.
+  Drag tiles and dividers to arrange them.
+- **Check what changed.** When an agent goes quiet, a bar shows the files and
+  lines changed, the commits, and the pull request with its checks. Click the
+  files for the diff, then mark it Reviewed.
+
 ### Find any conversation
 
-- **Every session, every profile in one list.** Merges all your Claude config
-  roots (`.claude`, `.claude-work`, `CLAUDE_CONFIG_DIR`, and any you add)
-  instead of showing only the folder you happen to be in. Grouped by project,
-  with counts and last-activity times.
-- **Search across everything at once:** title, first and last message, project
-  name and path, git branch, model, and session id. Live match count, one-click
-  clear, Escape to reset.
-- **Readable titles.** Raw first messages are often tool output or a wall of
-  markdown; titles are condensed to the first meaningful sentence.
-- **Star your favorites** so the conversations that matter are one click away,
-  instead of scrolling a hundred rows to find the good one.
-- **Rename any session** to something you will recognise later. Your original
-  transcripts are never modified.
+- **Claude Code and Codex together.** Work, client and personal logins in one
+  list across every project, each login in its own colour. Codex desktop chats
+  saved on your machine are there too.
+- **Search by a phrase** (Ctrl+F). Matches what you or the assistant wrote, as
+  well as titles, project names, folders, branches and models.
+- **Resume in one click.** The conversation opens in a real terminal inside the
+  app, in the folder and login it started in. No ids to copy.
+- **Keep conversations past 30 days.** Claude Code deletes old conversations
+  after 30 days by default. Session Deck keeps its own copy, and can raise the
+  limit to a year or forever. Claude Code only.
+- **Name and star the good ones.** Conversations go by Claude's own title or by
+  what you asked for, and you can rename any of them. Stars collect in
+  Favorites, and Jump back in lists your ten most recent.
 
-### Read it properly
+### Work in the terminals
 
-- Full transcript with colour-coded roles, per-message model and timestamp, and
-  tool calls dimmed so they do not drown out the conversation
-- Header showing project path, git branch, message count, token usage, profile,
-  and session id
+- **Show an agent what you see.** Paste a screenshot with Ctrl+V, or drop a
+  file on a terminal to type its path. Paste as text file hands over a long
+  text as a file.
+- **Minimize, reorder or stop.** A minimized agent keeps working. Drag tabs into
+  order. Stop and Close all ask first.
+- **Keep /btw answers.** Session Deck keeps them with the conversation and lists
+  any side chats you forked from it. Claude Code only.
+- **Full Access, when you choose it.** Start or resume an agent without
+  permission prompts. It asks you to confirm every time, and the terminal is
+  clearly marked.
+- **The keys you know.** Shift+Enter starts a new line, Ctrl+C copies a
+  selection or interrupts when nothing is selected, and Ctrl+A selects all.
+  Copy command gives you the exact line to resume a conversation in your own
+  terminal.
+- **Update without losing your place.** Updates wait while terminals are open.
+  Install one anyway and your Claude Code terminals reopen on the same
+  conversations.
 
-### Get back to work
+### Files, logins and the rest
 
-- **Resume in place.** Opens a real terminal inside the app running
-  `claude --resume` in that session's own directory. No copying ids.
-- **Start a new session** in the selected project, or any folder you pick, under
-  whichever profile you choose.
-- **Several terminals at once,** as tabs. They keep running while you browse
-  elsewhere.
-- **Dock it where you want:** right-hand side or along the bottom, drag to
-  resize, collapse to a rail when you need the space.
-- **Windows keyboard behaviour:** Ctrl+V pastes, Ctrl+A selects, Ctrl+C copies a
-  selection. **Drop a file on the terminal** and its full path is typed for you,
-  so you can hand Claude Code an exact file.
-
-### Browse the files
-
-- **Syntax highlighting** for SQL, YAML, Python, TypeScript, JavaScript, Rust,
-  Go, Java, C, C++, C#, Ruby, shell, PowerShell, JSON, TOML, XML, HTML, CSS,
-  Dockerfile, and Markdown, following your theme
-- **Rendered previews** for Markdown, PDF, HTML, and images, with a full-screen
-  view
-- Reachable from any session in one click, or on its own from the top bar
-
-### See what you have configured
-
-- **Library** of every skill, agent, and MCP server across your profiles and
-  projects, gathered from `skills/`, `agents/`, and `.mcp.json`
-- Filter by type, search names and descriptions, and reveal any of them on disk
-
-### Understand your usage
-
-- Sessions, messages, total tokens with an input and output split, cache tokens
-- 21-day activity chart, tokens by model, and your busiest projects
-
-### Living with it
-
-- Light, dark, and system themes, syntax colours included
-- Layout remembered between runs: pane widths, dock size, and dock position
-- Automatic signed updates, offered in a banner rather than installed behind
-  your back
+- **Read and edit files in the app.** Markdown and HTML open beside a live
+  preview, code is highlighted, and PDFs and images open as they are. Ctrl+P
+  jumps to any file. Opened from a conversation, it lists the files that
+  conversation changed first.
+- **Reach anything by typing.** Ctrl+Shift+P opens one box for every command,
+  project, theme and recent conversation.
+- **Keep work and personal apart.** Add each login once, with its own name and
+  colour, or create a new one and sign in from the app. Filter to one login, or
+  hide it.
+- **Tidy the project list.** Pin the projects you use, hide the ones you do not,
+  and sort by name, date or count. Focus mode (Ctrl+Shift+F) hides everything
+  but your work.
+- **Pick a look.** Eight themes, six accent colours and an interface size from
+  85% to 140%, following Windows between light and dark.
+- **Library and Stats.** Every skill, agent and MCP server across your logins
+  and projects, and your sessions, messages, tokens, models and busiest
+  projects.
+- **Feedback from the app.** Send an idea, a problem or a question, follow it
+  under Yours, and vote on the ideas others sent.
 
 ## New to Session Deck?
 
-The [overview PDF](../../releases/download/v0.8.1/Session-Deck-overview.pdf)
+The [full guide (PDF)](https://github.com/DakotaDataEng/claude-session-deck-release/releases/download/v0.10.0/Session-Deck-overview.pdf)
 covers every feature with screenshots, where it fits next to Claude desktop,
 common questions, and who to ask.
 
